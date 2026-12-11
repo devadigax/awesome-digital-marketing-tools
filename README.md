@@ -46,6 +46,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Hootsuite](https://hootsuite.com/) - Manage all social media in one dashboard.
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
+- [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
 
 ## SEO Tools
 - [Ahrefs](https://ahrefs.com/) - All-in-one SEO toolset for backlink analysis, keyword research, and site audits.
@@ -71,6 +72,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Facebook Ads Manager](https://www.facebook.com/business/tools/ads-manager) - Create, manage, and optimize ads on Facebook and Instagram.
 - [AdEspresso](https://adespresso.com/) - Facebook, Instagram, and Google Ads management and optimization.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+- [AdMapix](https://www.admapix.com/) - AI ad creative intelligence for competitor research and market signal analysis across mobile games, apps, and ecommerce.
 
 ## Landing Page Builders
 - [Unbounce](https://unbounce.com/) - Build high-converting landing pages without coding.
