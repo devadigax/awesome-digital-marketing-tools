@@ -47,6 +47,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
+- [Chime Scheduler](https://schedule.getchime.co) - Free Buffer and Hootsuite alternative for 15 networks, run from ChatGPT or Claude: $0 a month for 5 channels, where Buffer charges $30, Postiz $29 and Sprout Social $99. X posts cost 5 cents, or 75 cents with a link.
 
 ## SEO Tools
 - [Ahrefs](https://ahrefs.com/) - All-in-one SEO toolset for backlink analysis, keyword research, and site audits.
