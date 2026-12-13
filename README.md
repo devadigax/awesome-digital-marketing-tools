@@ -83,6 +83,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [ActiveCampaign](https://www.activecampaign.com/) - Marketing automation, CRM, and email marketing platform.
 - [Marketo](https://www.marketo.com/) - Adobe's marketing automation platform for enterprise.
 - [Drip](https://www.drip.com/) - Ecommerce marketing automation for growing brands.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - B2B workspace with an MCP connector for market monitoring, LinkedIn scheduling, prospect scoring, and deal tracking.
 
 ---
 
