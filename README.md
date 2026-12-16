@@ -65,6 +65,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Hotjar](https://www.hotjar.com/) - Heatmaps, session recordings, and user feedback.
 - [Mixpanel](https://mixpanel.com/) - Product and user analytics for growth teams.
 - [Supermetrics](https://supermetrics.com/) - Automate marketing reporting across multiple platforms.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Ask questions about connected advertising, web analytics, and CRM data to analyze cross-channel marketing performance.
 - [Vaneform](https://vaneform.com/) - Free website traffic checker for monthly visits, trends and visitor sources on any domain.
 
 ## Advertising Tools
