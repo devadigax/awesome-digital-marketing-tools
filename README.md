@@ -101,6 +101,9 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [HubSpot Academy](https://academy.hubspot.com/) - Free digital marketing, sales, and service courses.
 - [Google Digital Garage](https://learndigital.withgoogle.com/digitalgarage) - Free online marketing and career courses.
 - [Coursera: Digital Marketing Specialization](https://www.coursera.org/specializations/digital-marketing) - University-level training for digital marketing fundamentals.
+- [Instagram Engagement Rate Benchmarks (igtrackr)](https://igtrackr.com/guides/what-is-good-engagement-rate) - Guide to what counts as a good Instagram engagement rate, how it is calculated and typical ranges by account size.
+- [How Many Hashtags to Use on Instagram (igtrackr)](https://igtrackr.com/guides/how-many-hashtags-on-instagram) - Guide to Instagram's current hashtag limit and how to choose hashtags.
+- [Instagram Story Insights Explained (igtrackr)](https://igtrackr.com/guides/instagram-story-insights) - Guide to reading Instagram Story metrics such as reach, replies and exits.
 
 ---
 
