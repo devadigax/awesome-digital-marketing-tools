@@ -66,6 +66,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [BuzzSumo](https://buzzsumo.com/) - Discover top-performing content and trending influencers.
 - [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Works with Claude and ChatGPT.
 - [Publishr](https://github.com/CancelYourSaas/publishr-mcp) - Draft, score and publish SEO articles through an MCP server.
+- [Maestro](https://studio.acedata.cloud/maestro) - Turn a product brief and brand assets into a narrated, captioned draft for review through a metered video service.
 
 ## Analytics and Reporting Tools
 - [Google Analytics](https://analytics.google.com/) - Industry-standard web analytics platform.
