@@ -51,7 +51,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [OpenSparta](https://opensparta.com/en) - Automate Telegram replies and qualify leads.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
-- [Chime Scheduler](https://schedule.getchime.co) - Schedule social media posts from an AI assistant.
+- [Chime Scheduler](https://schedule.getchime.co/?utm_source=gh-devadigax-awesome-digital-marketing-tools&utm_medium=directory&utm_campaign=scheduler_listings) - Schedule social media posts from an AI assistant.
 
 ## SEO Tools
 - [Ahrefs](https://ahrefs.com/) - All-in-one SEO toolset for backlink analysis, keyword research, and site audits.
