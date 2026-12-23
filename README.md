@@ -52,6 +52,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
 - [Chime Scheduler](https://schedule.getchime.co) - Schedule social media posts from an AI assistant.
+- [twtData](https://twtdata.com/) - Export X (Twitter) followers, following lists and tweets to CSV, and check an account's followers for bots.
 
 ## SEO Tools
 - [Ahrefs](https://ahrefs.com/) - All-in-one SEO toolset for backlink analysis, keyword research, and site audits.
