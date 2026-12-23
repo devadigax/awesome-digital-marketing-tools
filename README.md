@@ -50,6 +50,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
 - [OpenSparta](https://opensparta.com/en) - Automate Telegram replies and qualify leads.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Schedule social media posts and review their performance from an MCP client.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
 - [Chime Scheduler](https://schedule.getchime.co) - Schedule social media posts from an AI assistant.
 
