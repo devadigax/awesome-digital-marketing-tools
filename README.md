@@ -88,6 +88,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Unbounce](https://unbounce.com/) - Build high-converting landing pages without coding.
 - [Instapage](https://instapage.com/) - Landing page platform with personalization and optimization features.
 - [Leadpages](https://www.leadpages.com/) - Affordable landing page builder for small businesses.
+- [Plandalf](https://plandalf.com/) - Branded checkout for landing pages and websites, with order bumps, upsells and coupons.
 
 ## Marketing Automation Platforms
 - [ActiveCampaign](https://www.activecampaign.com/) - Marketing automation, CRM, and email marketing platform.
