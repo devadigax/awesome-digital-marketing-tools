@@ -40,6 +40,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [FairValid](https://fairvalid.com) - Verify email addresses and find B2B contacts through a web app, API, or authenticated MCP connector.
 - [Revenue Scout](https://revenuescout.ai/) - Find and prioritize public social media conversations relevant to a product.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - Lead generation and prospecting on LinkedIn.
+- [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach campaigns with a unified inbox, lead management, analytics, an API and an MCP server.
 
 ## Social Media Tools
 - [Best IG Captions](https://bestigcaptions.com/instagram-caption-generator/) - Find Instagram captions by mood, topic, tone and length.
