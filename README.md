@@ -59,7 +59,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Moz](https://moz.com/) - SEO software with link building, keyword research, and rank tracking.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) - SEO and keyword research tool for content marketers.
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Connect AI assistants to Search Console, GA4 and Bing Webmaster Tools.
-- [AskSERP](https://askserp.com/) - Hosted MCP server that lets AI assistants read Search Console, GA4 and Bing Webmaster data (15 free lookups, then $99 once).
+- [AskSERP](https://askserp.com/) - Hosted MCP server that lets AI assistants read Search Console, GA4 and Bing Webmaster data (15 free lookups, then a one-time payment).
 
 ## Content Marketing Tools
 - [Grammarly](https://www.grammarly.com/) - AI-powered writing assistant.
