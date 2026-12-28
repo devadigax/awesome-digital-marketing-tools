@@ -59,6 +59,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Moz](https://moz.com/) - SEO software with link building, keyword research, and rank tracking.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) - SEO and keyword research tool for content marketers.
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Connect AI assistants to Search Console, GA4 and Bing Webmaster Tools.
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-devadigax&utm_medium=github&utm_campaign=staila) - Free check of whether ChatGPT, Gemini and Claude name your brand on five buyer questions, and who they name instead.
 
 ## Content Marketing Tools
 - [Grammarly](https://www.grammarly.com/) - AI-powered writing assistant.
