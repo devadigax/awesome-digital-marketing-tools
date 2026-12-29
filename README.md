@@ -48,6 +48,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable AI-agent skills for planning, adapting, reviewing, scheduling, and publishing social media content through BulkPublish.
 - [Hootsuite](https://hootsuite.com/) - Manage all social media in one dashboard.
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) - Draft, review, and schedule posts in a brand’s voice from a connected AI app.
 - [OpenSparta](https://opensparta.com/en) - Automate Telegram replies and qualify leads.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
