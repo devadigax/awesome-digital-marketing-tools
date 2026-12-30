@@ -39,6 +39,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Snov.io](https://snov.io/) - Email finding, verification, and outreach automation.
 - [FairValid](https://fairvalid.com) - Verify email addresses and find B2B contacts through a web app, API, or authenticated MCP connector.
 - [Revenue Scout](https://revenuescout.ai/) - Find and prioritize public social media conversations relevant to a product.
+- [FirstSales](https://firstsales.io) - AI SDR for cold email that researches each lead, then writes and sends personal emails. Paid plans from $29 a month.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - Lead generation and prospecting on LinkedIn.
 - [Leadsets](https://www.leadsets.ai) - B2B contact and company data API and remote MCP server for AI agents with search, enrichment, and work email verification.
 
