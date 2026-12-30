@@ -98,6 +98,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Marketo](https://www.marketo.com/) - Adobe's marketing automation platform for enterprise.
 - [Drip](https://www.drip.com/) - Ecommerce marketing automation for growing brands.
 - [Lead Scorer](https://lead-scorer.com/mcp-server) - Monitor sales opportunities and schedule LinkedIn posts through an AI assistant.
+- [Grades.com](https://www.grades.com/) - Review management for businesses: Google and other review sites in one inbox, review requests by email and text, AI reply drafts and a view of what AI assistants say about the business.
 
 ---
 
