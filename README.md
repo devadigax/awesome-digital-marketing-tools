@@ -56,6 +56,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
 - [Chime Scheduler](https://schedule.getchime.co) - Schedule social media posts from an AI assistant.
 - [UpvotePulse](https://upvotepulse.com/) - Monitor public Reddit posts and keywords via REST API, hosted MCP server, private Atom feeds, and webhook alerts.
+- [XPilot](https://xpilot.one/en/) - Track seven live X rankings by views-per-hour pace and small-account breakouts, filter topics in Creator Studio, and use browser-local search and weighted 280-character tools.
 
 ## SEO Tools
 - [Ahrefs](https://ahrefs.com/) - All-in-one SEO toolset for backlink analysis, keyword research, and site audits.
