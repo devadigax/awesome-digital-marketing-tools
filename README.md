@@ -91,6 +91,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [AdMapix](https://www.admapix.com/) - AI ad creative intelligence for competitor research and market signal analysis across mobile games, apps, and ecommerce.
 - [Adspy](https://www.adspy.sh/) - Research public ads and social media posts through an MCP server.
 - [MartLLM](https://martllm.com/docs/ad-creative-workflows) - Turn one product photo into video and picture ad creatives (a person holding the product, static variations, a spin clip) with Veo, Kling, Seedance and other models, as n8n workflows or a script on one prepaid key.
+- [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=search) - Check which Google Ads searches a negative keyword would exclude under broad, phrase, and exact match.
 
 ## Landing Page Builders
 - [Unbounce](https://unbounce.com/) - Build high-converting landing pages without coding.
