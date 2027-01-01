@@ -89,6 +89,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [AdMapix](https://www.admapix.com/) - AI ad creative intelligence for competitor research and market signal analysis across mobile games, apps, and ecommerce.
 - [Adspy](https://www.adspy.sh/) - Research public ads and social media posts through an MCP server.
+- [MartLLM](https://martllm.com/docs/ad-creative-workflows) - Turn one product photo into video and picture ad creatives (a person holding the product, static variations, a spin clip) with Veo, Kling, Seedance and other models, as n8n workflows or a script on one prepaid key.
 
 ## Landing Page Builders
 - [Unbounce](https://unbounce.com/) - Build high-converting landing pages without coding.
