@@ -53,6 +53,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Overdrive Lab Agent](https://overdrivelab.com/agents) - Draft, review, and schedule posts in a brand’s voice from a connected AI app.
 - [OpenSparta](https://opensparta.com/en) - Automate Telegram replies and qualify leads.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Schedule social media posts and review their performance from an MCP client.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
 - [Chime Scheduler](https://schedule.getchime.co) - Schedule social media posts from an AI assistant.
 - [UpvotePulse](https://upvotepulse.com/) - Monitor public Reddit posts and keywords via REST API, hosted MCP server, private Atom feeds, and webhook alerts.
